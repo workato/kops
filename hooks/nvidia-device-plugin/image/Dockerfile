@@ -12,7 +12,8 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
-FROM debian:stretch-slim
+# INF-11631: fails on purpose, this fork is legacy.
+FROM legacy.invalid/debian:stretch-slim-removed
 # ^ Cannot be Alpine since it does not support systemctl
 # ^ Systemctl is used to control systemd resources of the host
 
